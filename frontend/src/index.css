@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+/* Custom CSS Variables (Design Tokens) */
+@layer base {
+  :root {
+    --color-primary: #00AFF5;
+    --color-primary-dark: #0096D1;
+    --color-primary-light: #E6F7FF;
+    --color-text: #054752;
+    --color-muted: #708C91;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    color: #054752;
+    background-color: #ffffff;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+}
